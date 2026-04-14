@@ -4,54 +4,68 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Team Bio</title>
-    <link rel="stylesheet" href="styles.css"> <!-- Link to external CSS file -->
+    <link rel="stylesheet" href="styles.css">
 </head>
 <body>
+    <header>
+        <h1>Meet Our Team</h1>
+        <img src="img/team-logo.png" alt="Team Logo" class="team-logo">
+        <nav>
+            <button onclick="showSection('bios')">Team Bios</button>
+            <button onclick="showSection('vision')">Team Vision</button>
+        </nav>
+    </header>
 
-<header>
-    <h1>Meet Our Team</h1>
-    <!-- Example team logo -->
-    <img src="img/team-logo.png" alt="Team Logo" class="team-logo">
+    <div id="bios" class="container">
+        <div class="card">
+            <h2>Emely Ruiz Almaguer</h2>
+            <p>Frontend Developer</p>
+            <button onclick="toggleBio('bio1')">Show Bio</button>
+            <p id="bio1" class="bio">John is a skilled frontend developer with 5 years of experience in creating responsive web applications.</p>
+            <object width="50%" height="70px" data="img/ERAicon.png"></object>
+            <button onclick="toggleBio('mood1'); toggleBio('pic'); toggleBio('ppl')">Show Moodboard</button>
+            <object id="mood1" class="bio" width="50%" height="70px" data="img/penguin.png"></object>
+            <object id="pic" class="bio" width="70%" height="70px" data="img/sql.png"></object>
+            <object id="ppl" class="bio" width="60%" height="70px" data="img/Linus.webp"></object>
+        </div>
 
-    <!-- Navigation menu to switch between sections -->
-    <nav>
-        <button onclick="showSection('bios')">Team Bios</button>
-        <button onclick="showSection('vision')">Team Vision</button>
-    </nav>
-</header>
+        <div class="card">
+            <h2>Lee Tropezado</h2>
+            <p>Backend Developer</p>
+            <button onclick="toggleBio('bio2')">Show Bio</button>
+            <p id="bio2" class="bio">Lee is a backend developer specializing in server-side logic and database management.</p>
+        </div>
 
-<!-- Team bios section (default section) -->
-<div id="bios" class="container">
-    <!-- Each card represents an individual team member -->
-    <div class="card">
-        <h2>Emely Ruiz Almaguer</h2>
-        <object width="50%" height="70px" data="img/ERAicon.png"></object>
-        <button onclick="toggleBio('bio1'); toggleBio('pic'); toggleBio('ppl')">Show Moodboard</button>
-        <object id="bio1" class="bio" width="50%" height="70px" data="img/penguin.png"></object>
-        <object id="pic" class="bio" width="70%" height="70px" data="img/sql.png"></object>
-        <object id="ppl" class="bio" width="60%" height="70px" data="img/Linus.webp"></object>
+        <div class="card">
+            <h2>Raheim Hayes</h2>
+            <p>Content Writer</p>
+            <button onclick="toggleBio('bio3')">Show Bio</button>
+            <p id="bio3" class="bio">
+                Hi, I’m Raheim, a Computer Science student at UNC Charlotte. I enjoy building software using Java and Python, with experience in data structures, algorithms, and backend development. I bring a creative mindset into tech, combining logic with artistic expression through music and design. I’m passionate about creating meaningful projects and pushing myself to grow both as a developer and as a creator. My goal is to become a software engineer while building my own brand and tech-driven ventures. I don’t just write code—I build experiences.
+            </p>
+            <img src="img/IMG_8160.jpg" width="25%" height="70" alt="Raheim">
+            <button onclick="toggleBio('img1'); toggleBio('img2')">Show Moodboard</button>
+            <img id="img1" class="bio" src="img/IMG_1280.JPG" width="60%" height="100" alt="Moodboard Image 1">
+            <img id="img2" class="bio" src="img/IMG_0719.PNG" width="60%" height="100" alt="Moodboard Image 2">
+        </div>
     </div>
-    <div class="card">
-        <h2>Jane Smith</h2>
-        <p>Backend Developer</p>
-        <button onclick="toggleBio('bio2')">Show Bio</button>
-        <p id="bio2" class="bio">Jane is a backend developer specializing in server-side logic and database management.</p>
+
+    <div id="vision" class="container" style="display: none;">
+        <h2>Our Mission Statement</h2>
+        <p>
+            As a team of computer scientists, our mission is to design and develop thoughtful, user-centered software that solves real-world problems. With our project ChoreSync, we aim to create a practical solution that improves communication and fairness in shared living environments. We focus on building applications that are not only functional but also intuitive and meaningful to the user.
+        </p>
+
+        <h3>Team Rules</h3>
+        <ul>
+            <li><strong>Commitment:</strong> Every team member will complete their assigned tasks before each sprint deadline. If someone cannot finish on time, they must notify the group chat at least 24 hours in advance.</li>
+            <li><strong>Courage:</strong> Team members will speak up if they disagree with a decision or feel a task is unclear. No idea is too small to bring up during sprint planning.</li>
+            <li><strong>Focus:</strong> During sprints, each member will concentrate only on their assigned tasks. Meetings will follow a set agenda and stay on topic.</li>
+            <li><strong>Openness:</strong> Members will be transparent about their progress, including any blockers or delays. Regular updates will be shared in the group chat.</li>
+            <li><strong>Respect:</strong> Every member’s opinion will be heard without interruption. Feedback will be constructive, and teammates will assume good intentions from one another.</li>
+        </ul>
     </div>
-    <div class="card">
-        <h2>Emily Johnson</h2>
-        <p>UI/UX Designer</p>
-        <button onclick="toggleBio('bio3')">Show Bio</button>
-        <p id="bio3" class="bio">Emily is a UI/UX designer with a passion for creating user-friendly interfaces.</p>
-    </div>
-</div>
 
-<!-- Team vision/mission statement section (hidden by default) -->
-<div id="vision" class="container" style="display: none;">
-    <h2>Our Mission Statement</h2>
-    <p>We strive to create a collaborative, inclusive, and innovative environment where team members feel empowered to push boundaries and achieve excellence in their craft. Our mission is to deliver high-quality solutions that meet and exceed our clients' expectations.</p>
-</div>
-
-<script src="script.js"></script> <!-- Link to external JavaScript file -->
-
+    <script src="script.js"></script>
 </body>
 </html>
